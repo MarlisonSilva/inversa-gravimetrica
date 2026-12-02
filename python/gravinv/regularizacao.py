@@ -22,7 +22,7 @@ import numpy as np
 
 
 def matriz_suavidade(n_prismas):
-    """Matriz S, (M−1) × M, de diferenças finitas de primeira ordem."""
+    """Matriz S, (M-1) x M, de diferenças finitas de primeira ordem."""
     S = np.zeros((n_prismas - 1, n_prismas))
     k = np.arange(n_prismas - 1)
     S[k, k] = -1.0

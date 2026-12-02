@@ -142,8 +142,9 @@ def curvatura_suavizada(lambdas, phi_d, phi_r, suavizacao=0.03, n=2000):
     t = t[o]
     x = np.log10(np.asarray(phi_d, float))[o]
     y = np.log10(np.asarray(phi_r, float))[o]
-    sx = UnivariateSpline(t, x, k=4, s=suavizacao)
-    sy = UnivariateSpline(t, y, k=4, s=suavizacao)
+    grau = min(4, t.size - 1)   # 4, salvo em curvas com poucos pontos válidos
+    sx = UnivariateSpline(t, x, k=grau, s=suavizacao)
+    sy = UnivariateSpline(t, y, k=grau, s=suavizacao)
     tt = np.linspace(t[0], t[-1], n)
     x1, x2 = sx.derivative(1)(tt), sx.derivative(2)(tt)
     y1, y2 = sy.derivative(1)(tt), sy.derivative(2)(tt)
@@ -157,6 +158,8 @@ def indice_canto(lambdas, phi_d, phi_r, suavizacao=0.03):
     """
     lambdas = np.asarray(lambdas, float)
     validos = np.flatnonzero(nao_dominados(phi_d, phi_r))
+    if validos.size < 3:
+        return int(validos[0])
     tt, k = curvatura_suavizada(lambdas[validos], np.asarray(phi_d)[validos],
                                 np.asarray(phi_r)[validos], suavizacao)
     t_canto = tt[int(np.argmax(k))]

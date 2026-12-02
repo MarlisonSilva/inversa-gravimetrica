@@ -11,16 +11,16 @@ cada iteração para cada partícula (⊙ = produto elemento a elemento).
 
 Ciclo:
     1. gerar K partículas com posições aleatórias dentro dos limites;
-    2–3. avaliar a função objetivo de cada partícula (problema direto incluso);
+    2-3. avaliar a função objetivo de cada partícula (problema direto incluso);
     4. atualizar as melhores posições individuais e a melhor global;
     5. atualizar velocidades e posições;
-    6. repetir 2–5 até o critério de parada.
+    6. repetir 2-5 até o critério de parada.
 
 Escolhas de implementação (precisam constar no artigo, nos [PREENCHER]):
 - posições iniciais uniformes nos limites (padrão) ou em torno de um modelo
   inicial, como a estimativa da placa de Bouguer (opção modelo_inicial);
 - velocidades iniciais nulas;
-- velocidade limitada a ±fracao_vmax × (limite_superior − limite_inferior);
+- velocidade limitada a ±fracao_vmax x (limite_superior - limite_inferior);
 - partícula que sai dos limites volta para o limite e tem a componente da
   velocidade daquela direção zerada;
 - parada pelo número máximo de iterações ou, se `tolerancia` for dada,
