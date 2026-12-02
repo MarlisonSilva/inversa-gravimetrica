@@ -17,6 +17,7 @@ Uso (a partir da pasta python/, com o venv ativo e `pip install -r requirements.
 
     python experimentos/rodar_tudo.py
     python experimentos/rodar_tudo.py --processos 4     (inversões simultâneas nas etapas 1 a 3)
+    python experimentos/rodar_tudo.py --so-tempos       (só a etapa 4; exige as etapas 1 e 2 já feitas)
 
 Saída em python/resultados/rerun/. Deixe o computador ligado e sem
 suspender durante a execução (algumas horas).
@@ -211,6 +212,8 @@ def main():
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--processos", type=int, default=os.cpu_count() or 2,
                    help="inversões simultâneas nas etapas 1 a 3 (padrão: núcleos lógicos)")
+    p.add_argument("--so-tempos", action="store_true",
+                   help="roda só a etapa 4, com os parâmetros já salvos em parametros_escolhidos.json")
     a = p.parse_args()
     SAIDA.mkdir(parents=True, exist_ok=True)
     info = {"plataforma": platform.platform(), "processador": platform.processor(),
@@ -219,9 +222,13 @@ def main():
     json.dump(info, open(SAIDA / "maquina.json", "w", encoding="utf-8"), indent=1)
     log(f"Início. Máquina: {info}")
     t0 = time.time()
-    etapa_curvas(a.processos)
-    params = etapa_escolha()
-    etapa_finais(params, a.processos)
+    if a.so_tempos:
+        with open(SAIDA / "parametros_escolhidos.json", encoding="utf-8") as f:
+            params = json.load(f)["params"]
+    else:
+        etapa_curvas(a.processos)
+        params = etapa_escolha()
+        etapa_finais(params, a.processos)
     etapa_tempos(params)
     log(f"FIM. Tempo total: {(time.time() - t0) / 3600:.2f} h")
 
