@@ -1,0 +1,7 @@
+{
+ "plataforma": "Windows-10-10.0.19045-SP0",
+ "processador": "AMD64 Family 23 Model 17 Stepping 0, AuthenticAMD",
+ "nucleos_logicos": 4,
+ "python": "3.11.9",
+ "numpy": "2.4.6"
+}

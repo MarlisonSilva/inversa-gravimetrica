@@ -1,0 +1,182 @@
+[
+ {
+  "caso": "graben_isolado",
+  "reg": "sv",
+  "semente": 0,
+  "serial": 96.54777149999427,
+  "paralelo_2": 60.01252720000048,
+  "igual_2": true,
+  "paralelo_4": 40.3905406000049,
+  "igual_4": true
+ },
+ {
+  "caso": "graben_isolado",
+  "reg": "sv",
+  "semente": 1,
+  "serial": 96.09613839999656,
+  "paralelo_2": 59.9076675000033,
+  "igual_2": true,
+  "paralelo_4": 40.259740300003614,
+  "igual_4": true
+ },
+ {
+  "caso": "graben_isolado",
+  "reg": "tv",
+  "semente": 0,
+  "serial": 95.66996530000324,
+  "paralelo_2": 59.878125700000965,
+  "igual_2": true,
+  "paralelo_4": 40.419270600003074,
+  "igual_4": true
+ },
+ {
+  "caso": "graben_isolado",
+  "reg": "tv",
+  "semente": 1,
+  "serial": 95.59675179999613,
+  "paralelo_2": 59.69297270000243,
+  "igual_2": true,
+  "paralelo_4": 40.296233900000516,
+  "igual_4": true
+ },
+ {
+  "caso": "graben_isolado",
+  "reg": "huber",
+  "semente": 0,
+  "serial": 95.39534680000361,
+  "paralelo_2": 59.998458900001424,
+  "igual_2": true,
+  "paralelo_4": 40.502963000006275,
+  "igual_4": true
+ },
+ {
+  "caso": "graben_isolado",
+  "reg": "huber",
+  "semente": 1,
+  "serial": 95.4264714000019,
+  "paralelo_2": 59.82772720000503,
+  "igual_2": true,
+  "paralelo_4": 40.37500870000076,
+  "igual_4": true
+ },
+ {
+  "caso": "duas_subbacias",
+  "reg": "sv",
+  "semente": 0,
+  "serial": 166.70313789999636,
+  "paralelo_2": 102.37259839999751,
+  "igual_2": true,
+  "paralelo_4": 67.84513019999576,
+  "igual_4": true
+ },
+ {
+  "caso": "duas_subbacias",
+  "reg": "sv",
+  "semente": 1,
+  "serial": 166.4936749000044,
+  "paralelo_2": 102.04819339999813,
+  "igual_2": true,
+  "paralelo_4": 68.29632159999892,
+  "igual_4": true
+ },
+ {
+  "caso": "duas_subbacias",
+  "reg": "tv",
+  "semente": 0,
+  "serial": 166.08982209999522,
+  "paralelo_2": 101.78776030000154,
+  "igual_2": true,
+  "paralelo_4": 67.90827549999813,
+  "igual_4": true
+ },
+ {
+  "caso": "duas_subbacias",
+  "reg": "tv",
+  "semente": 1,
+  "serial": 167.12146989999746,
+  "paralelo_2": 102.31315890000405,
+  "igual_2": true,
+  "paralelo_4": 68.08425229999557,
+  "igual_4": true
+ },
+ {
+  "caso": "duas_subbacias",
+  "reg": "huber",
+  "semente": 0,
+  "serial": 167.23949130000256,
+  "paralelo_2": 102.54718220000359,
+  "igual_2": true,
+  "paralelo_4": 68.09776090000378,
+  "igual_4": true
+ },
+ {
+  "caso": "duas_subbacias",
+  "reg": "huber",
+  "semente": 1,
+  "serial": 167.73117009999987,
+  "paralelo_2": 102.44708959999844,
+  "igual_2": true,
+  "paralelo_4": 68.29930420000164,
+  "igual_4": true
+ },
+ {
+  "caso": "ponte_do_poema",
+  "reg": "sv",
+  "semente": 0,
+  "serial": 52.128578600000765,
+  "paralelo_2": 33.44620030000078,
+  "igual_2": true,
+  "paralelo_4": 22.936424999999872,
+  "igual_4": true
+ },
+ {
+  "caso": "ponte_do_poema",
+  "reg": "sv",
+  "semente": 1,
+  "serial": 51.744180399997276,
+  "paralelo_2": 33.110072199997376,
+  "igual_2": true,
+  "paralelo_4": 22.775679300000775,
+  "igual_4": true
+ },
+ {
+  "caso": "ponte_do_poema",
+  "reg": "tv",
+  "semente": 0,
+  "serial": 51.37892670000292,
+  "paralelo_2": 32.76898329999676,
+  "igual_2": true,
+  "paralelo_4": 22.68796200000361,
+  "igual_4": true
+ },
+ {
+  "caso": "ponte_do_poema",
+  "reg": "tv",
+  "semente": 1,
+  "serial": 51.65559260000009,
+  "paralelo_2": 33.17991819999588,
+  "igual_2": true,
+  "paralelo_4": 22.805064799998945,
+  "igual_4": true
+ },
+ {
+  "caso": "ponte_do_poema",
+  "reg": "huber",
+  "semente": 0,
+  "serial": 51.39521450000029,
+  "paralelo_2": 32.65312090000225,
+  "igual_2": true,
+  "paralelo_4": 22.662527599997702,
+  "igual_4": true
+ },
+ {
+  "caso": "ponte_do_poema",
+  "reg": "huber",
+  "semente": 1,
+  "serial": 50.9237379000042,
+  "paralelo_2": 32.72196350000013,
+  "igual_2": true,
+  "paralelo_4": 22.521139200005564,
+  "igual_4": true
+ }
+]

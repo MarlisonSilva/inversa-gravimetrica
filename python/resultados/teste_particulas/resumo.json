@@ -1,0 +1,42 @@
+[
+ {
+  "execucao": "uniforme_K1000_s0",
+  "inicializacao": "uniforme",
+  "particulas": 1000,
+  "semente": 0,
+  "phi": 0.13439120509114488,
+  "phi_d": 0.11492032295581386,
+  "erro_rms_km": 0.7496210484271758,
+  "tempo_s": 606.1153053999999
+ },
+ {
+  "execucao": "uniforme_K1000_s1",
+  "inicializacao": "uniforme",
+  "particulas": 1000,
+  "semente": 1,
+  "phi": 0.2596197149019752,
+  "phi_d": 0.23599751043087275,
+  "erro_rms_km": 0.8103651004842949,
+  "tempo_s": 599.8333739
+ },
+ {
+  "execucao": "uniforme_K1000_s2",
+  "inicializacao": "uniforme",
+  "particulas": 1000,
+  "semente": 2,
+  "phi": 0.6572457064281584,
+  "phi_d": 0.6341896671576623,
+  "erro_rms_km": 0.9671360768316185,
+  "tempo_s": 608.6591309
+ },
+ {
+  "execucao": "bouguer_K300_s0",
+  "inicializacao": "bouguer",
+  "particulas": 300,
+  "semente": 0,
+  "phi": 0.012875929359927908,
+  "phi_d": 0.006688058606433828,
+  "erro_rms_km": 0.1124904702503376,
+  "tempo_s": 176.45036469999968
+ }
+]
